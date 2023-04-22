@@ -1,4 +1,4 @@
-### Suman
+## Suman
 |Sl.No|Title|Components used(Electrical)|Components used(Mechanical)|Mechanism|Links|
 |-----|-----|---------------------------|---------------------------|---------|-----|
 |1.|DIY Arduino Based Winding Machine|Arduino Nano, 0.96 OLED display, NEMA 17 stepper motor, rotary encoder, IR sensor|20mm Aluminium rod, ball bearings, rubber belt, bobbin gripper|The basic concept of the machine is to create a smaller spool of copper wire from a larger one automatically. A rotary dial is used to select the number of turns of the wire you want, which displays on the OLED display.|https://www.youtube.com/watch?v=FovKKOP4ps4|
