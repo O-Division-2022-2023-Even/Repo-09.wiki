@@ -1,5 +1,0 @@
-DIY Arduino based toroid coil winding
-|SL.NO| components used (Electrical) | components used (Mechanical) | Mechanism |
-|-----|------------------------------|------------------------------|-----------|
-|1| Plyboard for the spool ring,Machine frame,Machune base,Toroid core roller cum holder | 12mm plyboard spool ring=145mm DIA,626z bearing&Nut bolts,20*20 ALU profile,NYlon Rod 30mm DIA Flange bearing.| In order to wind wire around that ring.A machine has to pass wire through the inside of the the ring,around the outside,and back inside again and then repeat that process many time.|
-|2| NEMA 17 Stepper motor,dc motor,PCB,3D printer control box,rotating encoder | 16*2 12C LCD display | A machine has to pass wire through the inside of the the ring,around the outside,and back inside again and then repeat that process many time it is low cost and available in market |
